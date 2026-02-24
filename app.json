@@ -1,5 +1,10 @@
 {
   "expo": {
+    "extra": {
+      "APPWRITE_ENDPOINT": "https://sfo.cloud.appwrite.io/v1",
+      "APPWRITE_PROJECT_ID": "6991aa93001be3efd9fc"
+    },
+    "scheme": "fitness",
     "name": "fitness",
     "slug": "fitness",
     "version": "1.0.0",
@@ -24,6 +29,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router"
+    ]
   }
 }
